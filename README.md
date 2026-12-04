@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-federicomoza.github.io-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://federicomoza.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar%20%2F%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-usuario)
-[![Email](https://img.shields.io/badge/Email-Contacto%20%2F%20Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fedemolano@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contacto%20%2F%20Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@ejemplo.com)
 
 </div>
 
@@ -59,6 +59,8 @@
 
 | Proyecto / Project | Área / Domain | Descripción / Description | Stack |
 | :--- | :---: | :--- | :--- |
+| [**realtime-cloud-pipeline-simulator**](https://github.com/federicomoza/realtime-cloud-pipeline-simulator) · [🚀 **Live Demo**](https://federicomoza.github.io/realtime-cloud-pipeline-simulator/) | `Cloud` `AI` `Live 60fps` | Simulador animado en tiempo real de pipeline AWS (API Gateway → SQS → Lambda → S3 → AI) con picos 3x, Chaos Engineering y logs CloudWatch. / Live 60fps AWS + AI streaming simulator with traffic spikes & Chaos Engineering. | HTML5 Canvas, JS, AWS Architecture |
+| [**powerbi-enterprise-retail-analytics**](https://github.com/federicomoza/powerbi-enterprise-retail-analytics) · [🚀 **Live BI**](https://federicomoza.github.io/powerbi-enterprise-retail-analytics/) | `Power BI` `DAX` `Live App` | Analítica retail experta en Power BI: Modelo Estrella Kimball, DAX avanzado (YoY, YTD, ABC Pareto), Power Query M, RLS y Dashboard Web interactivo. / Expert Power BI retail analytics with Kimball Star Schema, DAX, Power Query M & live web dashboard. | Power BI, DAX, Power Query M, BI |
 | [**cloud-cost-calculator-aws**](https://github.com/federicomoza/cloud-cost-calculator-aws) · [🚀 **Live Demo**](https://federicomoza.github.io/cloud-cost-calculator-aws/) | `Cloud` `Live App` | Simulador interactivo de costos y FinOps en AWS (USD & COP) ejecutable directo en el navegador con exportación JSON/CSV. / Interactive AWS Cost & FinOps Estimator running live in the browser. | HTML, CSS, JS, AWS FinOps |
 | [**ai-data-explorer-studio**](https://github.com/federicomoza/ai-data-explorer-studio) · [🚀 **Live Demo**](https://federicomoza.github.io/ai-data-explorer-studio/) | `Data` `AI` `Live App` | Estudio web interactivo para perfilar CSV, auditar Data Quality, graficar métricas y consultar insights en el navegador. / Browser-based CSV profiler, Data Quality auditor & NL Insights studio. | HTML, CSS, JS, Data & AI |
 | [**cloud-etl-data-pipeline**](https://github.com/federicomoza/cloud-etl-data-pipeline) | `Data` `Cloud` | Pipeline ETL modular en Python con Open-Meteo API, almacén SQLite, exportación a AWS S3, Docker y CI. / Modular Python ETL pipeline with Open-Meteo API, SQLite warehouse, AWS S3 export, Docker & CI. | Python, SQL, AWS S3, Docker |
