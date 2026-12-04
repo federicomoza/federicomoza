@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-federicomoza.github.io-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://federicomoza.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar%20%2F%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-usuario)
-[![Email](https://img.shields.io/badge/Email-Contacto%20%2F%20Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](fedemolano@ejemplo.com)
+[![Email](https://img.shields.io/badge/Email-Contacto%20%2F%20Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](fedemolano@gmail.com)
 
 </div>
 
