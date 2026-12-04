@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-federicomoza.github.io-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://federicomoza.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar%20%2F%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-usuario)
-[![Email](https://img.shields.io/badge/Email-Contacto%20%2F%20Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](fedemolano@ejemplo.com)
+[![Email](https://img.shields.io/badge/Email-Contacto%20%2F%20Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@ejemplo.com)
 
 </div>
 
@@ -62,6 +62,9 @@
 | [**cloud-etl-data-pipeline**](https://github.com/federicomoza/cloud-etl-data-pipeline) | `Data` `Cloud` | Pipeline ETL modular en Python con Open-Meteo API, almacén SQLite, exportación a AWS S3, Docker y CI. / Modular Python ETL pipeline with Open-Meteo API, SQLite warehouse, AWS S3 export, Docker & CI. | Python, SQL, AWS S3, Docker |
 | [**ai-knowledge-assistant-rag**](https://github.com/federicomoza/ai-knowledge-assistant-rag) | `AI` `Backend` | API REST de RAG con FastAPI, recuperación TF-IDF + coseno, citas verificables, soporte LLM y Docker. / RAG REST API with FastAPI, TF-IDF cosine retrieval, source citations, LLM support & Docker. | Python, FastAPI, RAG, Docker |
 | [**aws-iac-cloud-starter**](https://github.com/federicomoza/aws-iac-cloud-starter) | `Cloud` `DevOps` | Infraestructura AWS con Terraform (VPC, S3 Data Lake cifrado, ECR, IAM mínimo privilegio), microservicio Docker y CI. / AWS Terraform starter (VPC, encrypted S3 Data Lake, ECR, least-privilege IAM), Docker service & CI. | Terraform, AWS, Docker, CI |
+| [**fintech-transactions-api**](https://github.com/federicomoza/fintech-transactions-api) | `Backend` `Fintech` | API REST Fintech con FastAPI, ledger SQL, protección de sobregiros, autenticación por token, alertas de anomalías y Docker. / Fintech REST API with FastAPI, SQL ledger, overdraft protection, token auth, anomaly alerts & Docker. | Python, FastAPI, SQL, Docker |
+| [**ecommerce-data-quality-bi**](https://github.com/federicomoza/ecommerce-data-quality-bi) | `Data` `BI` | Motor de calidad de datos con cuarentena de registros, Star Schema SQL y reporte ejecutivo de KPIs en COP. / Data quality engine with quarantine, SQL Star Schema warehouse & automated executive KPI reporting. | Python, SQL, Star Schema, BI |
+| [**aws-serverless-order-processor**](https://github.com/federicomoza/aws-serverless-order-processor) | `Cloud` `Serverless` | Procesador de órdenes orientado a eventos en AWS (Lambda + SQS + DLQ + SAM) con idempotencia, IVA 19% y logs JSON. / Event-driven AWS Serverless order processor (Lambda + SQS + DLQ + SAM) with idempotency & JSON logging. | AWS Lambda, SQS, SAM, Python |
 
 ---
 
