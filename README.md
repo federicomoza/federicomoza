@@ -57,13 +57,11 @@
 
 ### 🚀 Proyectos Destacados / Featured Projects
 
-> 💡 *Plantilla lista para actualizar conforme publiques tus repositorios.*
-
 | Proyecto / Project | Área / Domain | Descripción / Description | Stack |
 | :--- | :---: | :--- | :--- |
-| **Cloud Data Pipeline** *(Próximamente / Coming soon)* | `Data` `Cloud` | Pipeline ETL automatizado para ingesta, transformación y análisis en la nube. / Automated cloud ETL pipeline for data ingestion and analytics. | Python, SQL, Docker, Cloud |
-| **AI Knowledge Assistant (RAG)** *(Próximamente / Coming soon)* | `AI` `Backend` | Asistente conversacional sobre documentos propios con búsqueda semántica y API REST. / Document Q&A assistant powered by semantic search and REST API. | Python, FastAPI, LLMs, Vector DB |
-| **Infrastructure as Code Starter** *(Próximamente / Coming soon)* | `Cloud` `DevOps` | Despliegue reproducible de arquitectura cloud segura con CI/CD. / Reproducible cloud architecture deployment with CI/CD. | Terraform, Docker, GitHub Actions |
+| [**cloud-etl-data-pipeline**](https://github.com/federicomoza/cloud-etl-data-pipeline) | `Data` `Cloud` | Pipeline ETL modular en Python con Open-Meteo API, almacén SQLite, exportación a AWS S3, Docker y CI. / Modular Python ETL pipeline with Open-Meteo API, SQLite warehouse, AWS S3 export, Docker & CI. | Python, SQL, AWS S3, Docker |
+| [**ai-knowledge-assistant-rag**](https://github.com/federicomoza/ai-knowledge-assistant-rag) | `AI` `Backend` | API REST de RAG con FastAPI, recuperación TF-IDF + coseno, citas verificables, soporte LLM y Docker. / RAG REST API with FastAPI, TF-IDF cosine retrieval, source citations, LLM support & Docker. | Python, FastAPI, RAG, Docker |
+| [**aws-iac-cloud-starter**](https://github.com/federicomoza/aws-iac-cloud-starter) | `Cloud` `DevOps` | Infraestructura AWS con Terraform (VPC, S3 Data Lake cifrado, ECR, IAM mínimo privilegio), microservicio Docker y CI. / AWS Terraform starter (VPC, encrypted S3 Data Lake, ECR, least-privilege IAM), Docker service & CI. | Terraform, AWS, Docker, CI |
 
 ---
 
