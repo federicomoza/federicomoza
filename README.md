@@ -5,8 +5,8 @@
 ### Junior Developer · Cloud Engineer · AI Engineer · Data Engineer
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-federicomoza.github.io-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://federicomoza.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar%20%2F%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-usuario)
-[![Email](https://img.shields.io/badge/Email-Contacto%20%2F%20Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@ejemplo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Federico%20Molano-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/federico-molano/)
+[![Email](https://img.shields.io/badge/Email-fedemolano%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fedemolano@gmail.com)
 
 </div>
 
@@ -14,8 +14,8 @@
 
 ### 🇪🇸 Sobre mí | 🇬🇧 About Me
 
-- **ES:** Desarrollador Junior enfocado en **Cloud Engineering**, **Data Engineering** e **Inteligencia Artificial Aplicada**. Me apasiona diseñar arquitecturas escalables en la nube, construir pipelines de datos confiables e integrar modelos de IA para resolver problemas reales.
-- **EN:** Junior Developer focused on **Cloud Engineering**, **Data Engineering**, and **Applied AI**. I enjoy designing scalable cloud architectures, building reliable data pipelines, and integrating AI models to solve real-world problems.
+- **ES:** Desarrollador Junior formado en la **Universidad Sergio Arboleda**, con experiencia en **Semillero de Investigación** y **proyectos independientes** enfocados en **Cloud Engineering (AWS)**, **Data Engineering**, **Power BI (DAX/M)** e **Inteligencia Artificial Aplicada**.
+- **EN:** Junior Developer from **Universidad Sergio Arboleda**, with experience in an **Academic Research Group (Semillero de Investigación)** and **independent projects** focused on **Cloud Engineering (AWS)**, **Data Engineering**, **Power BI (DAX/M)**, and **Applied AI**.
 
 - 🌐 **Portafolio web / Portfolio:** [federicomoza.github.io](https://federicomoza.github.io)
 - 🌱 **Enfoque actual / Current Focus:** Cloud Architecture · ETL/ELT Pipelines · LLMs & AI Agents · Clean Code
