@@ -14,8 +14,8 @@
 
 ### 🇪🇸 Sobre mí | 🇬🇧 About Me
 
-- **ES:** Desarrollador Junior formado en la **Universidad Sergio Arboleda**, con experiencia en **Semillero de Investigación** y **proyectos independientes** enfocados en **Cloud Engineering (AWS)**, **Data Engineering**, **Power BI (DAX/M)** e **Inteligencia Artificial Aplicada**.
-- **EN:** Junior Developer from **Universidad Sergio Arboleda**, with experience in an **Academic Research Group (Semillero de Investigación)** and **independent projects** focused on **Cloud Engineering (AWS)**, **Data Engineering**, **Power BI (DAX/M)**, and **Applied AI**.
+- **ES:** Desarrollador Junior, **egresado de la Universidad Sergio Arboleda**, con experiencia en **Semillero de Investigación** y **proyectos independientes** enfocados en **Cloud Engineering (AWS)**, **Data Engineering**, **Power BI (DAX/M)** e **Inteligencia Artificial Aplicada**.
+- **EN:** Junior Developer, **graduate of Universidad Sergio Arboleda**, with experience in an **Academic Research Group (Semillero de Investigación)** and **independent projects** focused on **Cloud Engineering (AWS)**, **Data Engineering**, **Power BI (DAX/M)**, and **Applied AI**.
 
 - 🌐 **Portafolio web / Portfolio:** [federicomoza.github.io](https://federicomoza.github.io)
 - 🌱 **Enfoque actual / Current Focus:** Cloud Architecture · ETL/ELT Pipelines · LLMs & AI Agents · Clean Code
