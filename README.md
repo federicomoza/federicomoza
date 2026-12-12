@@ -41,7 +41,8 @@
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 
-#### 🤖 AI & Machine Learning
+#### 🤖 AI & Automation
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
@@ -60,6 +61,7 @@
 | Proyecto / Project | Área / Domain | Descripción / Description | Stack |
 | :--- | :---: | :--- | :--- |
 | ★ [**retailguard-ai-platform**](https://github.com/federicomoza/retailguard-ai-platform) · [🚀 **Live Control Tower**](https://federicomoza.github.io/retailguard-ai-platform/) | `Flagship` `Cloud` `Data` `AI` | Plataforma Enterprise E-Commerce & Fintech: ETL Medallion (`Bronze→Silver→Gold`), Fraud AI explicable, Churn RFM, Copilot SQL, FastAPI, AWS Terraform+Lambda, Power BI DAX y Control Tower 5 pestañas. / End-to-end Enterprise Intelligence Platform with Medallion ETL, Explainable Fraud AI, FastAPI, AWS Terraform+Lambda, Power BI DAX & Live Control Tower. | Python, FastAPI, AWS, Terraform, Power BI, Docker |
+| [**n8n-ai-automation-suite**](https://github.com/federicomoza/n8n-ai-automation-suite) · [🚀 **Live Simulator**](https://federicomoza.github.io/n8n-ai-automation-suite/) | `n8n` `AI` `Automation` | 3 workflows n8n JSON importables (AI Lead Qualifier, Cloud DQ Monitor e Ingesta RAG) + Docker Compose PostgreSQL, validador CI y Simulador interactivo. / 3 importable n8n workflows + Docker Compose, CI validator & Live Simulator. | n8n, Webhooks, LLMs, PostgreSQL, Docker |
 | [**realtime-cloud-pipeline-simulator**](https://github.com/federicomoza/realtime-cloud-pipeline-simulator) · [🚀 **Live Demo**](https://federicomoza.github.io/realtime-cloud-pipeline-simulator/) | `Cloud` `AI` `Live 60fps` | Simulador animado en tiempo real de pipeline AWS (API Gateway → SQS → Lambda → S3 → AI) con picos 3x, Chaos Engineering y logs CloudWatch. / Live 60fps AWS + AI streaming simulator with traffic spikes & Chaos Engineering. | HTML5 Canvas, JS, AWS Architecture |
 | [**powerbi-enterprise-retail-analytics**](https://github.com/federicomoza/powerbi-enterprise-retail-analytics) · [🚀 **Live BI**](https://federicomoza.github.io/powerbi-enterprise-retail-analytics/) | `Power BI` `DAX` `Live App` | Analítica retail experta en Power BI: Modelo Estrella Kimball, DAX avanzado (YoY, YTD, ABC Pareto), Power Query M, RLS y Dashboard Web interactivo. / Expert Power BI retail analytics with Kimball Star Schema, DAX, Power Query M & live web dashboard. | Power BI, DAX, Power Query M, BI |
 | [**cloud-cost-calculator-aws**](https://github.com/federicomoza/cloud-cost-calculator-aws) · [🚀 **Live Demo**](https://federicomoza.github.io/cloud-cost-calculator-aws/) | `Cloud` `Live App` | Simulador interactivo de costos y FinOps en AWS (USD & COP) ejecutable directo en el navegador con exportación JSON/CSV. / Interactive AWS Cost & FinOps Estimator running live in the browser. | HTML, CSS, JS, AWS FinOps |
